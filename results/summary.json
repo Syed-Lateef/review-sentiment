@@ -1,0 +1,20 @@
+[
+  {
+    "Cutoff": "0.35",
+    "Accuracy (%)": 73.4,
+    "Precision (%)": 67.51,
+    "Recall (%)": 87.7
+  },
+  {
+    "Cutoff": "0.5",
+    "Accuracy (%)": 78.2,
+    "Precision (%)": 78.72,
+    "Recall (%)": 75.82
+  },
+  {
+    "Cutoff": "0.65",
+    "Accuracy (%)": 74.8,
+    "Precision (%)": 86.42,
+    "Recall (%)": 57.38
+  }
+]
